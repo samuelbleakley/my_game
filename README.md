@@ -1,2 +1,2 @@
-# my_game
+# startup
 my cs 260 startup
